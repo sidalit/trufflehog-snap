@@ -1,6 +1,6 @@
 name: trufflehog
 base: core26
-version: '3.100.1'
+version: '3.100.2'
 title: TruffleHog
 icon: snap/gui/trufflehog.png
 summary: Find and verify leaked credentials in repositories, files and cloud services
